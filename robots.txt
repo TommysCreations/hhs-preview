@@ -1,0 +1,3 @@
+# Preview build: hidden from search engines (NOINDEX=true).
+User-agent: *
+Disallow: /
